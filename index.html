@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Happy Birthday!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+<h1 class="title">Happy Birthday, HQ Friend! 🎉</h1>
+<p class="subtitle">Work for 1 hour to get a card from HQ — Work for 3 hours for a <em>secret</em> prize! 😄</p>
+
+
+<div class="gift-area">
+<button id="startBtn" class="btn">Start 1 hour work</button>
+<button id="secretBtn" class="btn ghost">Work 3 hours (Secret Prize)</button>
+</div>
+
+
+<section id="cardArea" class="card-area hidden">
+<div id="confetti" aria-hidden="true"></div>
+<h2 id="message">Thanks for participating!</h2>
+<p id="timer">Timer: <span id="minutes">0</span>:<span id="seconds">00</span></p>
+<button id="stopBtn" class="btn alt">Stop & Reveal</button>
+</section>
+
+
+<section id="secretArea" class="secret-area hidden">
+<h3>🎁 Secret Prize</h3>
+<p>Congratulations — you unlocked the secret prize! Show this code to HQ: <strong id="prizeCode">HB-3HR-✨</strong></p>
+</section>
+
+
+<footer class="credits">Built by Eve Modra-O'Kane</footer>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
